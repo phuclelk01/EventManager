@@ -1,0 +1,185 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtSessionFormTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add New Session"
+            android:textColor="@color/primary"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtParentEvent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:text="Event Name"
+            android:textColor="@color/text_secondary"
+            android:textSize="15sp" />
+
+        <!-- Session name -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Session Name *"
+            android:textColor="@color/primary"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtSessionName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_input"
+            android:hint="Enter session name"
+            android:inputType="textCapSentences"
+            android:textSize="16sp" />
+
+        <!-- Session time -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Session Time *"
+            android:textColor="@color/primary"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtSessionTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_input"
+            android:hint="HH:mm"
+            android:focusable="false"
+            android:clickable="true"
+            android:cursorVisible="false"
+            android:textSize="16sp" />
+
+        <!-- Speaker -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Speaker *"
+            android:textColor="@color/primary"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtSpeaker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_input"
+            android:hint="Enter speaker name"
+            android:inputType="textCapWords"
+            android:textSize="16sp" />
+
+        <!-- Room -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Room *"
+            android:textColor="@color/primary"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtRoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="52dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_input"
+            android:hint="Enter room name or number"
+            android:inputType="textCapSentences"
+            android:textSize="16sp" />
+
+        <!-- Session type -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Session Type *"
+            android:textColor="@color/primary"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerSessionType"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_input"
+            android:spinnerMode="dropdown" />
+
+        <!-- Description -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Description (Optional)"
+            android:textColor="@color/primary"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtSessionDescription"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_input"
+            android:hint="Enter session description"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:textSize="16sp" />
+
+        <!-- Save button -->
+
+        <Button
+            android:id="@+id/btnSaveSession"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:backgroundTint="@color/primary"
+            android:text="Save Session"
+            android:textColor="@color/white"
+            android:textAllCaps="false"
+            android:textSize="16sp" />
+
+        <!-- Cancel button -->
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="@color/text_secondary"
+            android:text="Cancel"
+            android:textColor="@color/white"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+
+</ScrollView>

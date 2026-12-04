@@ -1,0 +1,37 @@
+<resources>
+
+    <string name="app_name">Event Manager</string>
+
+    <string name="welcome_admin">Welcome, Admin!</string>
+
+    <string name="dashboard_description">
+        Manage your events in one place.
+    </string>
+
+    <string name="total_events">Total Events</string>
+
+    <string name="total_sessions">Total Sessions</string>
+
+    <string name="manage_events">Manage Events</string>
+
+    <string name="manage_sessions">Manage Sessions</string>
+
+    <string name="search_events">Search Events</string>
+
+    <string name="cloud_sync">Cloud Synchronization</string>
+
+    <string name="add_event">Add New Event</string>
+
+    <string name="add_session">Add New Session</string>
+
+    <string name="save">Save</string>
+
+    <string name="edit">Edit</string>
+
+    <string name="delete">Delete</string>
+
+    <string name="cancel">Cancel</string>
+
+    <string name="confirm">Confirm</string>
+
+</resources>

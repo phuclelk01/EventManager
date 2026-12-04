@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Event Manager User</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <h1>Event Manager</h1>
+
+    <p>Discover upcoming events</p>
+
+</header>
+
+<!-- Home Page -->
+
+<main id="homePage">
+
+    <section class="welcome-card">
+
+        <h2>Welcome!</h2>
+
+        <p>
+            Explore events and save your
+            favourite events.
+        </p>
+
+    </section>
+
+    <!-- Statistics -->
+
+    <section class="statistics">
+
+        <div class="stat-card">
+
+            <span id="totalEvents">0</span>
+
+            <p>Total Events</p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <span id="totalSessions">0</span>
+
+            <p>Total Sessions</p>
+
+        </div>
+
+        <div class="stat-card favourite-stat"
+             onclick="showFavourites()">
+
+            <span id="totalFavourites">0</span>
+
+            <p>Favourites</p>
+
+        </div>
+
+    </section>
+
+    <!-- Search -->
+
+    <section class="search-card">
+
+        <h2>Search Events</h2>
+
+        <label for="searchName">
+            Event Name
+        </label>
+
+        <input
+                type="text"
+                id="searchName"
+                placeholder="Enter event name">
+
+        <label for="searchDate">
+            Event Date
+        </label>
+
+        <input
+                type="date"
+                id="searchDate">
+
+        <div class="button-row">
+
+            <button
+                    class="primary-button"
+                    onclick="searchEvents()">
+
+                Search
+
+            </button>
+
+            <button
+                    class="secondary-button"
+                    onclick="resetSearch()">
+
+                Reset
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Available Events -->
+
+    <section>
+
+        <div class="section-heading">
+
+            <h2>Available Events</h2>
+
+            <button
+                    class="refresh-button"
+                    onclick="loadData()">
+
+                Refresh
+
+            </button>
+
+        </div>
+
+        <p id="statusMessage">
+            Loading events...
+        </p>
+
+        <div id="eventList"></div>
+
+    </section>
+
+</main>
+
+<!-- Event Details -->
+
+<main id="detailPage" class="hidden">
+
+    <button
+            class="secondary-button back-button"
+            onclick="backFromDetails()">
+
+        Back
+
+    </button>
+
+    <div id="eventDetails"></div>
+
+    <button
+            id="btnDetailFavourite"
+            class="favourite-action"
+            onclick="toggleSelectedFavourite()">
+
+        Add to Favourites
+
+    </button>
+
+    <h2 class="session-heading">
+        Sessions
+    </h2>
+
+    <div id="sessionList"></div>
+
+</main>
+
+<!-- Favourite Events -->
+
+<main id="favouritePage" class="hidden">
+
+    <section class="welcome-card">
+
+        <h2>My Favourite Events</h2>
+
+        <p>
+            View and manage your saved events.
+        </p>
+
+    </section>
+
+    <div class="section-heading">
+
+        <h2>Saved Events</h2>
+
+        <span id="favouriteCount">0</span>
+
+    </div>
+
+    <div id="favouriteList"></div>
+
+</main>
+
+<!-- Notification -->
+
+<div id="toastMessage" class="toast hidden"></div>
+
+<!-- Bottom Navigation -->
+
+<nav class="bottom-navigation">
+
+    <button
+            id="navHome"
+            class="active"
+            onclick="showHome()">
+
+        <span class="nav-icon">⌂</span>
+
+        Home
+
+    </button>
+
+    <button
+            id="navFavourite"
+            onclick="showFavourites()">
+
+        <span class="nav-icon">♥</span>
+
+        Favourites
+
+    </button>
+
+    <button onclick="loadData()">
+
+        <span class="nav-icon">↻</span>
+
+        Refresh
+
+    </button>
+
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

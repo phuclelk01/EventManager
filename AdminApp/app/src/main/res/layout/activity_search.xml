@@ -1,0 +1,194 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Advanced Search"
+        android:textColor="@color/primary"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="16dp"
+        android:text="Find events and sessions"
+        android:textColor="@color/text_secondary"
+        android:textSize="15sp" />
+
+    <!-- Search mode -->
+
+    <RadioGroup
+        android:id="@+id/radioSearchMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/radioEvents"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:checked="true"
+            android:text="Events"
+            android:textColor="@color/primary"
+            android:buttonTint="@color/primary" />
+
+        <RadioButton
+            android:id="@+id/radioSessions"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="Sessions"
+            android:textColor="@color/primary"
+            android:buttonTint="@color/primary" />
+
+    </RadioGroup>
+
+    <!-- Select parent event -->
+
+    <LinearLayout
+        android:id="@+id/layoutSelectEvent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Select Event"
+            android:textColor="@color/primary"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerSelectEvent"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_input"
+            android:spinnerMode="dropdown" />
+
+    </LinearLayout>
+
+    <!-- Search field -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Search By"
+        android:textColor="@color/primary"
+        android:textStyle="bold" />
+
+    <Spinner
+        android:id="@+id/spinnerSearchField"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_input"
+        android:spinnerMode="dropdown" />
+
+    <!-- Search keyword -->
+
+    <EditText
+        android:id="@+id/edtSearchKeyword"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_input"
+        android:hint="Enter search keyword"
+        android:inputType="text"
+        android:singleLine="true"
+        android:textSize="16sp" />
+
+    <!-- Search and Clear buttons -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnSearch"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:backgroundTint="@color/primary"
+            android:text="Search"
+            android:textAllCaps="false"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnClearSearch"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:layout_marginStart="5dp"
+            android:backgroundTint="@color/text_secondary"
+            android:text="Clear"
+            android:textAllCaps="false"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+    <!-- Result count -->
+
+    <TextView
+        android:id="@+id/txtSearchResultCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="10dp"
+        android:text="0 results found"
+        android:textColor="@color/primary"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <!-- Search results -->
+
+    <ListView
+        android:id="@+id/listViewSearchResults"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="10dp" />
+
+    <!-- Empty result -->
+
+    <TextView
+        android:id="@+id/txtEmptySearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="20dp"
+        android:text="No results found"
+        android:textColor="@color/text_secondary"
+        android:visibility="gone" />
+
+    <!-- Back button -->
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="@color/text_secondary"
+        android:text="Back"
+        android:textAllCaps="false"
+        android:textColor="@color/white" />
+
+</LinearLayout>

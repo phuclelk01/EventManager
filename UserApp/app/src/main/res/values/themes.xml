@@ -1,0 +1,41 @@
+<resources>
+
+    <style
+        name="Theme.EventManagerUser"
+        parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <item name="colorPrimary">
+            #183153
+        </item>
+
+        <item name="colorPrimaryVariant">
+            #10243D
+        </item>
+
+        <item name="colorOnPrimary">
+            #FFFFFF
+        </item>
+
+        <item name="colorSecondary">
+            #159B65
+        </item>
+
+        <item name="android:statusBarColor">
+            #10243D
+        </item>
+
+        <item name="android:navigationBarColor">
+            #FFFFFF
+        </item>
+
+        <item name="android:windowLightStatusBar">
+            false
+        </item>
+
+        <item name="android:windowBackground">
+            #F4F6FA
+        </item>
+
+    </style>
+
+</resources>
